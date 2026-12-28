@@ -14,7 +14,9 @@ python -m http.server 8080
 ## Structure
 
 - `index.html` – all sections: Navigation, Hero, Steps strip, Giới thiệu, Chọn hướng học, Kết quả khóa học, Lộ trình thực chiến, Giảng viên, Một ngày học, Báo giá B2B, Điều kiện & thiết kế riêng, Footer · Form tư vấn.
+- `lam-bao-cung-tuoi-tre.html`, `truyen-thong-tuyen-sinh-va-xay-dung-thuong-hieu.html`, `nang-cao-nang-luc-truyen-thong-trong-thoi-dai-ai.html` – course detail pages (Figma frames `3314:341`, `3314:456`, `3314:568`), linked from the "Tìm hiểu" links on the landing page.
 - `css/styles.css` – design tokens (colors, gradient, Mulish type scale), desktop layout matching the 1440px frame, responsive breakpoints for tablet/phone.
+- `css/course.css` – styles for the course detail pages.
 - `js/main.js` – course filter chips, prefill of the consultation form from course/package links, mobile menu, form confirmation.
 - `assets/img/` – photos/logos downloaded from Figma and compressed (logo trimmed).
 - `assets/fonts/` – self-hosted Mulish (latin + vietnamese subsets).

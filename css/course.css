@@ -21,8 +21,8 @@
 .course-hero { padding: 73px 0; }
 .course-hero__inner { display: flex; align-items: flex-start; justify-content: space-between; gap: 48px; }
 .course-hero__text { display: flex; flex-direction: column; align-items: flex-start; gap: 16px; width: 752px; max-width: 100%; }
-.course-hero__cat { font-size: 14px; line-height: 16px; font-weight: 700; color: var(--red); }
-.course-hero__title { font-size: 48px; line-height: 57px; font-weight: 800; letter-spacing: -0.02em; color: var(--ink-2); }
+.course-hero__cat { font-size: 14px; line-height: 16px; font-weight: 700; color: var(--ink); }
+.course-hero__title { font-size: 48px; line-height: 57px; font-weight: 800; letter-spacing: -0.02em; color: var(--red); }
 .course-hero__desc { font-size: 18px; line-height: 28px; font-weight: 600; color: var(--navy); }
 .btn--red {
   display: inline-flex;

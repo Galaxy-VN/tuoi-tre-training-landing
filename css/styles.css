@@ -259,13 +259,24 @@ h1, h2, h3, h4, p { margin: 0; }
 .slider__btn:hover { background: #fff; }
 .slider__btn--prev { left: 12px; }
 .slider__btn--next { right: 12px; }
-.slider__dots { position: absolute; left: 0; right: 0; bottom: 12px; display: flex; justify-content: center; gap: 8px; }
+.slider__dots {
+  position: absolute;
+  left: 50%;
+  bottom: 12px;
+  transform: translateX(-50%);
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 10px;
+  border-radius: 999px;
+  background: rgba(0, 0, 0, 0.3);
+}
 .slider__dot {
   width: 8px;
   height: 8px;
   padding: 0;
   border-radius: 999px;
-  background: rgba(255, 255, 255, 0.55);
+  background: rgba(255, 255, 255, 0.7);
   transition: width 0.2s ease, background-color 0.2s ease;
 }
 .slider__dot.is-active { width: 22px; background: #fff; }

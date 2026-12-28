@@ -18,7 +18,7 @@ python -m http.server 8080
 - `css/styles.css` – design tokens (colors, gradient, Mulish type scale), desktop layout matching the 1440px frame, responsive breakpoints for tablet/phone.
 - `css/course.css` – styles for the course detail pages.
 - `js/main.js` – course filter chips, image slider ("Một ngày học"), prefill of the consultation form from course/package links, mobile menu, form confirmation.
-- `assets/img/` – photos/logos downloaded from Figma and compressed (logo trimmed). `slide-1.jpg`, `slide-2.jpg`, `slide-3.jpg` are the 3 slides of the "Một ngày học" slider (currently placeholders copied from other photos — replace with the real images).
+- `assets/img/` – photos/logos downloaded from Figma and compressed (logo trimmed). `slide-1.jpg`, `slide-2.jpg`, `slide-3.jpg` are the 3 slides of the "Một ngày học" slider.
 - `assets/fonts/` – self-hosted Mulish (latin + vietnamese subsets).
 
 ## Notes

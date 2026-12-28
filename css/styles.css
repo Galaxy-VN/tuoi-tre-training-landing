@@ -207,16 +207,7 @@ h1, h2, h3, h4, p { margin: 0; }
 /* Giảng viên */
 .instructors { padding: 64px 0; }
 .instructors__inner { display: flex; align-items: center; gap: 40px; }
-.instructors__media { position: relative; width: 470px; height: 290px; border-radius: 24px; overflow: hidden; background: #27a3e8; flex-shrink: 0; }
-.instructors__media img {
-  position: absolute;
-  width: 139.6%;
-  height: 150.7%;
-  left: -19.8%;
-  top: -50.7%;
-  max-width: none;
-  object-fit: cover;
-}
+.instructors__media { position: relative; width: 470px; height: 290px; border-radius: 24px; overflow: hidden; background: var(--grad-card); flex-shrink: 0; }
 .instructors__copy { flex: 1; min-width: 0; display: flex; flex-direction: column; align-items: flex-start; gap: 20px; }
 .bullets { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 12px; }
 .bullets li { display: flex; align-items: center; gap: 10px; font-size: 12px; line-height: 1.5; font-weight: 600; color: var(--navy); }
@@ -246,23 +237,13 @@ h1, h2, h3, h4, p { margin: 0; }
   opacity: 0.7;
 }
 
-/* Thư viện ảnh (slider tự động, đặt trên phần Giảng viên) */
-.showcase__slider {
-  position: relative;
-  height: clamp(240px, 40vw, 560px);
-  border-radius: 24px;
-  overflow: hidden;
-  background: var(--grad-card);
-}
-.showcase .slider__slide { opacity: 1; }
-
 .slider__track {
   display: flex;
   height: 100%;
   transform: translateX(calc(var(--slide, 0) * -100%));
   transition: transform 0.4s ease;
 }
-.slider__slide { flex: 0 0 100%; width: 100%; height: 100%; object-fit: cover; opacity: 0.85; }
+.slider__slide { flex: 0 0 100%; width: 100%; height: 100%; object-fit: cover; }
 .slider__btn {
   position: absolute;
   top: 50%;

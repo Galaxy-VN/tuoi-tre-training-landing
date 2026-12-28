@@ -1,0 +1,5 @@
+# Agent tooling (not part of the website)
+.agents/
+.claude/
+.omp/
+skills-lock.json

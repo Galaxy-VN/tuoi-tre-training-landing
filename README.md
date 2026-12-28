@@ -1,0 +1,27 @@
+# Tuổi Trẻ Training – Landing page
+
+Static website built from the Figma design **Final - Landing page** (`Kot450LKArH4Xc9gKEj68y`, frame **Landing page – Demo 1 (Desktop)**, node `3311:589`).
+
+## Run locally
+
+No build step. Use any static server (needed so local fonts load in Chrome):
+
+```bash
+python -m http.server 8080
+# open http://localhost:8080
+```
+
+## Structure
+
+- `index.html` – all sections: Navigation, Hero, Steps strip, Giới thiệu, Chọn hướng học, Kết quả khóa học, Lộ trình thực chiến, Giảng viên, Một ngày học, Báo giá B2B, Điều kiện & thiết kế riêng, Footer · Form tư vấn.
+- `css/styles.css` – design tokens (colors, gradient, Mulish type scale), desktop layout matching the 1440px frame, responsive breakpoints for tablet/phone.
+- `js/main.js` – course filter chips, prefill of the consultation form from course/package links, mobile menu, form confirmation.
+- `assets/img/` – photos/logos downloaded from Figma and compressed (logo trimmed).
+- `assets/fonts/` – self-hosted Mulish (latin + vietnamese subsets).
+
+## Notes
+
+- The Figma `Thông tin cần biết` block (`3311:873`) is hidden in the Demo 1 frame, so it is not rendered.
+- Mobile carousel + pagination dots (from the mobile frames) were replaced by a stacked card layout; the mobile menu is a simple anchor list.
+- The consultation form has no backend: it validates with native HTML constraints and shows a confirmation message (marked `shortcut:` in `js/main.js`).
+- Copy for the "Điều kiện thực hiện" eyebrow, custom-program lead, footer description and form placeholders was inferred from the design screenshot because the Figma MCP Starter quota ran out before those two sections could be fetched as context. Everything else comes verbatim from the Figma design context.

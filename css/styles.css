@@ -477,6 +477,7 @@ h1, h2, h3, h4, p { margin: 0; }
 .footer__desc { margin-top: 16px; max-width: 460px; min-height: 120px; font-size: 15px; line-height: 28px; font-weight: 600; color: rgba(255, 255, 255, 0.92); }
 .footer__info { display: flex; flex-direction: column; gap: 12px; }
 .footer__info p { font-size: 13px; line-height: 20px; color: rgba(255, 255, 255, 0.92); }
+.footer__info a:hover { text-decoration: underline; }
 .footer__info .footer__org { font-size: 16px; line-height: 20px; font-weight: 800; color: #fff; }
 
 .form {

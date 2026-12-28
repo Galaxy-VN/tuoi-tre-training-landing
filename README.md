@@ -25,5 +25,5 @@ python -m http.server 8080
 
 - The Figma `Thông tin cần biết` block (`3311:873`) is hidden in the Demo 1 frame, so it is not rendered.
 - Mobile carousel + pagination dots (from the mobile frames) were replaced by a stacked card layout; the mobile menu is a simple anchor list.
-- The consultation form has no backend: it validates with native HTML constraints and shows a confirmation message (marked `shortcut:` in `js/main.js`).
+- The consultation form posts to FormSubmit (`https://formsubmit.co/Tuoitretraining6724@gmail.com`), which forwards each submission as an email. FormSubmit requires a one-time activation: submit the form once on the live site, then click the "Activate Form" link sent to Tuoitretraining6724@gmail.com. After that the page redirects back to `index.html?sent=1#tu-van` and shows the confirmation message.
 - Copy for the "Điều kiện thực hiện" eyebrow, custom-program lead, footer description and form placeholders was inferred from the design screenshot because the Figma MCP Starter quota ran out before those two sections could be fetched as context. Everything else comes verbatim from the Figma design context.

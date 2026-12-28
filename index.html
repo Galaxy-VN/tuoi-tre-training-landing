@@ -423,14 +423,18 @@
         <p class="footer__desc">Để lại thông tin doanh nghiệp để đội ngũ Tuổi Trẻ Training liên hệ tư vấn chương trình đào tạo phù hợp.</p>
         <div class="footer__info">
           <p class="footer__org">Trung tâm Đào tạo Báo Tuổi Trẻ</p>
-          <p>Email: trungtamdaotao@tuoitre.com.vn</p>
+          <p>Email: <a href="mailto:Tuoitretraining6724@gmail.com">Tuoitretraining6724@gmail.com</a></p>
           <p>Địa chỉ: 60A Hoàng Văn Thụ, Phường Đức Nhuận, TP. Hồ Chí Minh</p>
           <p>Hotline: 093.557.4545</p>
         </div>
       </div>
-      <form class="form" id="consult-form">
+      <form class="form" id="consult-form" action="https://formsubmit.co/Tuoitretraining6724@gmail.com" method="POST">
         <h3 class="form__title">Nhận tư vấn khóa học</h3>
         <p class="form__sub">Điền thông tin mẫu để nhận tư vấn nhanh</p>
+        <input type="hidden" name="_subject" value="Yêu cầu tư vấn mới từ website Tuổi Trẻ Training">
+        <input type="hidden" name="_template" value="table">
+        <input type="hidden" name="_captcha" value="false">
+        <input type="hidden" name="_next" value="https://galaxy-vn.github.io/tuoi-tre-training-landing/index.html?sent=1#tu-van">
         <label class="sr-only" for="f-name">Họ và tên</label>
         <input id="f-name" name="name" placeholder="Họ và tên" required autocomplete="name">
         <label class="sr-only" for="f-company">Công ty / Chức vụ</label>
@@ -447,6 +451,7 @@
         </div>
         <label class="sr-only" for="f-interest">Chương trình quan tâm</label>
         <input id="f-interest" name="interest" placeholder="Chương trình quan tâm (nếu có)">
+        <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true">
         <button class="form__submit" type="submit">Gửi thông tin tư vấn</button>
         <p class="form__status" id="form-status" role="status" hidden></p>
       </form>

@@ -90,14 +90,10 @@ document.querySelectorAll('[data-slider]').forEach((slider) => {
   play();
 });
 
-// Static site: validate the form with the browser, then show a confirmation.
-// shortcut: no backend yet — wire this handler to the real CRM/API when available.
-const consultForm = document.getElementById('consult-form');
-const formStatus = document.getElementById('form-status');
-
-consultForm.addEventListener('submit', (event) => {
-  event.preventDefault();
+// Consultation form posts natively to FormSubmit (Tuoitretraining6724@gmail.com);
+// FormSubmit redirects back to index.html?sent=1#tu-van, where we show the confirmation.
+if (new URLSearchParams(location.search).has('sent')) {
+  const formStatus = document.getElementById('form-status');
   formStatus.textContent = 'Cảm ơn bạn! Tuổi Trẻ Training sẽ liên hệ tư vấn trong 24 giờ làm việc.';
   formStatus.hidden = false;
-  consultForm.reset();
-});
+}

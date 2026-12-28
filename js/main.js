@@ -41,11 +41,13 @@ navMenu.querySelectorAll('a').forEach((link) => {
   });
 });
 
-// Image slider ("Một ngày học"): arrows, dots and swipe.
+// Image slider: arrows, dots, swipe and autoplay (paused on hover/focus or when reduced motion is on).
 document.querySelectorAll('[data-slider]').forEach((slider) => {
   const slides = [...slider.querySelectorAll('.slider__slide')];
   const dots = [...slider.querySelectorAll('.slider__dot')];
+  const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
   let index = 0;
+  let timer = null;
 
   const go = (next) => {
     index = (next + slides.length) % slides.length;
@@ -55,6 +57,16 @@ document.querySelectorAll('[data-slider]').forEach((slider) => {
       if (i === index) dot.setAttribute('aria-current', 'true');
       else dot.removeAttribute('aria-current');
     });
+  };
+
+  const stop = () => {
+    clearInterval(timer);
+    timer = null;
+  };
+  const play = () => {
+    stop();
+    if (reducedMotion.matches) return;
+    timer = setInterval(() => go(index + 1), 4500);
   };
 
   slider.querySelector('.slider__btn--prev').addEventListener('click', () => go(index - 1));
@@ -69,6 +81,13 @@ document.querySelectorAll('[data-slider]').forEach((slider) => {
     startX = null;
     if (Math.abs(dx) > 40) go(index + (dx < 0 ? 1 : -1));
   });
+
+  slider.addEventListener('pointerenter', stop);
+  slider.addEventListener('pointerleave', play);
+  slider.addEventListener('focusin', stop);
+  slider.addEventListener('focusout', play);
+  document.addEventListener('visibilitychange', () => (document.hidden ? stop() : play()));
+  play();
 });
 
 // Static site: validate the form with the browser, then show a confirmation.

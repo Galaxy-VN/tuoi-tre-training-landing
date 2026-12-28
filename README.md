@@ -17,8 +17,8 @@ python -m http.server 8080
 - `lam-bao-cung-tuoi-tre.html`, `truyen-thong-tuyen-sinh-va-xay-dung-thuong-hieu.html`, `nang-cao-nang-luc-truyen-thong-trong-thoi-dai-ai.html` – course detail pages (Figma frames `3314:341`, `3314:456`, `3314:568`), linked from the "Tìm hiểu" links on the landing page.
 - `css/styles.css` – design tokens (colors, gradient, Mulish type scale), desktop layout matching the 1440px frame, responsive breakpoints for tablet/phone.
 - `css/course.css` – styles for the course detail pages.
-- `js/main.js` – course filter chips, prefill of the consultation form from course/package links, mobile menu, form confirmation.
-- `assets/img/` – photos/logos downloaded from Figma and compressed (logo trimmed).
+- `js/main.js` – course filter chips, image slider ("Một ngày học"), prefill of the consultation form from course/package links, mobile menu, form confirmation.
+- `assets/img/` – photos/logos downloaded from Figma and compressed (logo trimmed). `slide-1.jpg`, `slide-2.jpg`, `slide-3.jpg` are the 3 slides of the "Một ngày học" slider (currently placeholders copied from other photos — replace with the real images).
 - `assets/fonts/` – self-hosted Mulish (latin + vietnamese subsets).
 
 ## Notes

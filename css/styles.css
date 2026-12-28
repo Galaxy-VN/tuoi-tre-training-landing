@@ -235,15 +235,42 @@ h1, h2, h3, h4, p { margin: 0; }
   overflow: hidden;
   background: var(--grad-card);
 }
-.day__photo img {
+.slider__track {
+  display: flex;
+  height: 100%;
+  transform: translateX(calc(var(--slide, 0) * -100%));
+  transition: transform 0.4s ease;
+}
+.slider__slide { flex: 0 0 100%; width: 100%; height: 100%; object-fit: cover; opacity: 0.85; }
+.slider__btn {
   position: absolute;
-  left: 0;
-  top: -80px;
-  width: 100%;
-  height: 480px;
-  max-width: none;
-  object-fit: cover;
-  opacity: 0.7;
+  top: 50%;
+  transform: translateY(-50%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.9);
+  color: var(--navy);
+  transition: background-color 0.15s ease;
+}
+.slider__btn:hover { background: #fff; }
+.slider__btn--prev { left: 12px; }
+.slider__btn--next { right: 12px; }
+.slider__dots { position: absolute; left: 0; right: 0; bottom: 12px; display: flex; justify-content: center; gap: 8px; }
+.slider__dot {
+  width: 8px;
+  height: 8px;
+  padding: 0;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.55);
+  transition: width 0.2s ease, background-color 0.2s ease;
+}
+.slider__dot.is-active { width: 22px; background: #fff; }
+@media (prefers-reduced-motion: reduce) {
+  .slider__track { transition: none; }
 }
 .day__highlight {
   width: 380px;
@@ -535,7 +562,6 @@ h1, h2, h3, h4, p { margin: 0; }
   .cond-cta .btn { width: auto; }
 
   .day__photo { height: 220px; }
-  .day__photo img { height: 360px; top: -60px; }
   .day__highlight { min-height: 200px; }
   .day__highlight-eyebrow { height: 60px; }
   .partners img { width: 52px; height: 52px; }

@@ -41,6 +41,36 @@ navMenu.querySelectorAll('a').forEach((link) => {
   });
 });
 
+// Image slider ("Một ngày học"): arrows, dots and swipe.
+document.querySelectorAll('[data-slider]').forEach((slider) => {
+  const slides = [...slider.querySelectorAll('.slider__slide')];
+  const dots = [...slider.querySelectorAll('.slider__dot')];
+  let index = 0;
+
+  const go = (next) => {
+    index = (next + slides.length) % slides.length;
+    slider.style.setProperty('--slide', index);
+    dots.forEach((dot, i) => {
+      dot.classList.toggle('is-active', i === index);
+      if (i === index) dot.setAttribute('aria-current', 'true');
+      else dot.removeAttribute('aria-current');
+    });
+  };
+
+  slider.querySelector('.slider__btn--prev').addEventListener('click', () => go(index - 1));
+  slider.querySelector('.slider__btn--next').addEventListener('click', () => go(index + 1));
+  dots.forEach((dot, i) => dot.addEventListener('click', () => go(i)));
+
+  let startX = null;
+  slider.addEventListener('pointerdown', (e) => { startX = e.clientX; });
+  slider.addEventListener('pointerup', (e) => {
+    if (startX === null) return;
+    const dx = e.clientX - startX;
+    startX = null;
+    if (Math.abs(dx) > 40) go(index + (dx < 0 ? 1 : -1));
+  });
+});
+
 // Static site: validate the form with the browser, then show a confirmation.
 // shortcut: no backend yet — wire this handler to the real CRM/API when available.
 const consultForm = document.getElementById('consult-form');

@@ -20,7 +20,7 @@ python -m http.server 8080
 - `cam-nang.html` + `css/brochure.css` + `js/brochure.js` – post-form page that waits, auto-downloads the brochure PDF and links back to the homepage.
 - `js/main.js` – course filter chips, auto-playing image slider (inside the Giảng viên section, next to the copy; pauses on hover/focus and respects reduced motion), prefill of the consultation form from course/package links, mobile menu, required-field validation / disabled submit state.
 - `assets/img/` – photos/logos downloaded from Figma and compressed (logo trimmed). `slide-1.jpg` … `slide-4.jpg` are the 4 slides of the slider in the Giảng viên section.
-- `assets/fonts/` – self-hosted Mulish (latin + vietnamese subsets).
+- `assets/fonts/` – self-hosted variable fonts (weight 200–1000): **Mulish** for the homepage/landing and brochure page (Figma Demo 2 uses Mulish 400/600/700/800, headings are real ExtraBold 800) and **Nunito** for the 3 course detail pages (their Figma frames `3314:341`, `3314:456`, `3314:568` use Nunito 400/700/800). Latin + Vietnamese subsets.
 
 ## Notes
 

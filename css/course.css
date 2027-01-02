@@ -1,5 +1,6 @@
 /* Course detail pages – from Figma frames 3314:341, 3314:456, 3314:568 */
 
+.detail { font-family: 'Nunito', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; }
 .detail .container { width: min(1280px, 100% - 48px); }
 .detail .nav .container { width: min(1200px, 100% - 48px); }
 .detail .nav__inner { justify-content: flex-start; }
@@ -21,9 +22,9 @@
 .course-hero { padding: 73px 0; }
 .course-hero__inner { display: flex; align-items: flex-start; justify-content: space-between; gap: 48px; }
 .course-hero__text { display: flex; flex-direction: column; align-items: flex-start; gap: 16px; width: 752px; max-width: 100%; }
-.course-hero__cat { font-size: 14px; line-height: 16px; font-weight: 700; color: var(--ink); }
-.course-hero__title { font-size: 48px; line-height: 57px; font-weight: 800; letter-spacing: -0.02em; color: var(--red); }
-.course-hero__desc { font-size: 18px; line-height: 28px; font-weight: 600; color: var(--navy); }
+.course-hero__cat { font-size: 12px; line-height: 16px; font-weight: 800; color: var(--ink); }
+.course-hero__title { font-size: 44px; line-height: 57px; font-weight: 800; letter-spacing: -0.02em; color: var(--red); }
+.course-hero__desc { font-size: 18px; line-height: 28px; font-weight: 400; color: var(--navy); }
 .btn--red {
   display: inline-flex;
   align-items: center;
@@ -43,7 +44,7 @@
 
 /* Shared section headings */
 .course-section { padding-bottom: 56px; }
-.course-section__eyebrow { font-size: 14px; line-height: 18px; font-weight: 700; letter-spacing: 0.02em; text-transform: uppercase; color: var(--red); }
+.course-section__eyebrow { font-size: 13px; line-height: 18px; font-weight: 800; color: var(--red); }
 .course-section__title { margin-top: 12px; font-size: 32px; line-height: 44px; font-weight: 800; letter-spacing: -0.01em; color: var(--ink-2); }
 
 /* Goals */
@@ -59,8 +60,8 @@
   background: linear-gradient(90deg, #fe0029 0%, #cb0310 30%, #b71d1f 58%, #851827 84%);
   color: #fff;
 }
-.goal-card__title { font-size: 20px; line-height: 30px; font-weight: 800; color: #fff; }
-.goal-card__desc { font-size: 15px; line-height: 24px; font-weight: 600; color: rgba(255, 255, 255, 0.92); }
+.goal-card__title { font-size: 22px; line-height: 30px; font-weight: 800; color: #fff; }
+.goal-card__desc { font-size: 16px; line-height: 24px; font-weight: 400; color: rgba(255, 255, 255, 0.92); }
 
 /* Roadmap */
 .roadmap-card {
@@ -73,9 +74,9 @@
   border-radius: 20px;
   background: #fff;
 }
-.roadmap-card__row { display: flex; flex-wrap: wrap; gap: 0 8px; font-size: 15px; line-height: 22px; }
+.roadmap-card__row { display: flex; flex-wrap: wrap; gap: 0 8px; font-size: 16px; line-height: 22px; }
 .roadmap-card__name { font-weight: 800; color: var(--navy); }
-.roadmap-card__desc { font-weight: 600; color: var(--slate); }
+.roadmap-card__desc { font-weight: 400; color: var(--slate); }
 
 /* Gallery */
 .gallery__row { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; margin-top: 12px; }
@@ -93,8 +94,8 @@
   color: #fff;
   text-align: center;
 }
-.course-cta__title { font-size: 30px; line-height: 44px; font-weight: 800; }
-.course-cta__desc { font-size: 15px; line-height: 22px; font-weight: 600; }
+.course-cta__title { font-size: 32px; line-height: 44px; font-weight: 800; }
+.course-cta__desc { font-size: 16px; line-height: 22px; font-weight: 400; }
 .course-cta .btn--white { padding: 13px 28px; font-size: 16px; font-weight: 800; line-height: 22px; }
 
 /* More courses */
@@ -109,14 +110,14 @@
   border-radius: 16px;
   background: #dfe3ec;
 }
-.more-card__cat { font-size: 12px; line-height: 18px; font-weight: 700; color: #666a73; }
-.more-card__title { font-size: 20px; line-height: 28px; font-weight: 700; color: var(--red); }
+.more-card__cat { font-size: 13px; line-height: 18px; font-weight: 400; color: #666a73; }
+.more-card__title { font-size: 22px; line-height: 30px; font-weight: 700; color: var(--red); }
 .more-card__link {
   display: inline-flex;
   align-items: center;
   height: 44px;
-  font-size: 14px;
-  font-weight: 700;
+  font-size: 16px;
+  font-weight: 800;
   color: var(--red);
 }
 .more-card__link:hover { text-decoration: underline; }

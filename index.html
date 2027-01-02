@@ -423,27 +423,27 @@
       </div>
       <form class="form" id="consult-form" action="https://formsubmit.co/Tuoitretraining6724@gmail.com" method="POST">
         <h3 class="form__title">Nhận tư vấn khóa học</h3>
-        <p class="form__sub">Điền thông tin mẫu để nhận tư vấn nhanh</p>
+        <p class="form__sub">Vui lòng điền đầy đủ các trường bắt buộc (*) để nhận tư vấn và brochure</p>
         <input type="hidden" name="_subject" value="Yêu cầu tư vấn mới từ website Tuổi Trẻ Training">
         <input type="hidden" name="_template" value="table">
         <input type="hidden" name="_captcha" value="false">
-        <input type="hidden" name="_next" value="https://galaxy-vn.github.io/tuoi-tre-training-landing/index.html?sent=1#tu-van">
-        <label class="sr-only" for="f-name">Họ và tên</label>
-        <input id="f-name" name="name" placeholder="Họ và tên" required autocomplete="name">
-        <label class="sr-only" for="f-company">Công ty / Chức vụ</label>
-        <input id="f-company" name="company" placeholder="Công ty / Chức vụ" required autocomplete="organization">
+        <input type="hidden" name="_next" value="https://galaxy-vn.github.io/tuoi-tre-training-landing/cam-nang.html">
+        <label class="sr-only" for="f-name">Họ và tên (bắt buộc)</label>
+        <input id="f-name" name="name" placeholder="Họ và tên *" required aria-required="true" autocomplete="name">
+        <label class="sr-only" for="f-company">Công ty / Chức vụ (bắt buộc)</label>
+        <input id="f-company" name="company" placeholder="Công ty / Chức vụ *" required aria-required="true" autocomplete="organization">
         <div class="form__row">
           <div>
-            <label class="sr-only" for="f-email">Email</label>
-            <input id="f-email" type="email" name="email" placeholder="Email" required autocomplete="email">
+            <label class="sr-only" for="f-email">Email (bắt buộc)</label>
+            <input id="f-email" type="email" name="email" placeholder="Email *" required aria-required="true" autocomplete="email">
           </div>
           <div>
-            <label class="sr-only" for="f-phone">Điện thoại</label>
-            <input id="f-phone" type="tel" name="phone" placeholder="Điện thoại" required autocomplete="tel">
+            <label class="sr-only" for="f-phone">Điện thoại (bắt buộc)</label>
+            <input id="f-phone" type="tel" name="phone" placeholder="Điện thoại *" required aria-required="true" autocomplete="tel">
           </div>
         </div>
-        <label class="sr-only" for="f-interest">Chương trình quan tâm</label>
-        <input id="f-interest" name="interest" placeholder="Chương trình quan tâm (nếu có)">
+        <label class="sr-only" for="f-interest">Chương trình quan tâm (bắt buộc)</label>
+        <input id="f-interest" name="interest" placeholder="Chương trình quan tâm *" required aria-required="true">
         <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true">
         <button class="form__submit" type="submit">Gửi thông tin tư vấn</button>
         <p class="form__status" id="form-status" role="status" hidden></p>

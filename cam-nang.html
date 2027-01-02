@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cảm ơn bạn đã gửi yêu cầu – Tuổi Trẻ Training</title>
+  <meta name="description" content="Cảm ơn bạn đã gửi yêu cầu tư vấn. Brochure Trung tâm Đào tạo Báo Tuổi Trẻ đang được tải xuống.">
+  <meta name="robots" content="noindex">
+  <link rel="stylesheet" href="assets/fonts/fonts.css">
+  <link rel="stylesheet" href="css/styles.css?v=3">
+  <link rel="stylesheet" href="css/brochure.css">
+</head>
+<body class="brochure-page">
+  <header class="nav">
+    <div class="container nav__inner">
+      <a class="nav__brand" href="index.html" aria-label="Tuổi Trẻ Training – về trang chủ">
+        <img src="assets/img/logo.png" alt="Tuổi Trẻ Training" width="119" height="38">
+      </a>
+    </div>
+  </header>
+
+  <main class="brochure">
+    <div class="container brochure__inner">
+      <div class="brochure-card" data-brochure>
+        <p class="eyebrow">CẢM NANG TRUNG TÂM ĐÀO TẠO</p>
+        <h1 class="brochure__title">Cảm ơn bạn đã gửi yêu cầu!</h1>
+        <p class="brochure__desc" id="brochure-desc">Yêu cầu của bạn đã được ghi nhận. Brochure Trung tâm Đào tạo Báo Tuổi Trẻ đang được chuẩn bị cho bạn, vui lòng đợi trong giây lát…</p>
+
+        <div class="brochure__loading" id="brochure-loading">
+          <div class="brochure__progress" id="brochure-progress" role="progressbar" aria-label="Đang chuẩn bị brochure" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+            <span></span>
+          </div>
+          <p class="brochure__loading-text"><span class="brochure__spinner" aria-hidden="true"></span> Đang chuẩn bị brochure PDF…</p>
+        </div>
+
+        <div class="brochure__ready" id="brochure-ready" hidden>
+          <div class="brochure__done">
+            <span class="brochure__check" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>
+            </span>
+            <span>Brochure đã sẵn sàng — file PDF đang được tải xuống.</span>
+          </div>
+          <a class="brochure__btn" id="brochure-link" href="assets/brochure/brochure-trung-tam-dao-tao-tuoi-tre.pdf" download="Brochure-Tuoi-Tre-Training.pdf">
+            Tải brochure (PDF · 2,6 MB)
+          </a>
+          <p class="brochure__note">Không thấy file tải xuống? Nhấn nút <strong>Tải brochure</strong> ở trên để tải lại.</p>
+          <p class="brochure__next">Đội ngũ Tuổi Trẻ Training sẽ liên hệ tư vấn cho bạn trong 24 giờ làm việc.</p>
+          <a class="brochure__back" href="index.html">← Về trang chủ</a>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <script src="js/brochure.js"></script>
+</body>
+</html>

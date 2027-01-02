@@ -17,7 +17,8 @@ python -m http.server 8080
 - `lam-bao-cung-tuoi-tre.html`, `truyen-thong-tuyen-sinh-va-xay-dung-thuong-hieu.html`, `nang-cao-nang-luc-truyen-thong-trong-thoi-dai-ai.html` – course detail pages (Figma frames `3314:341`, `3314:456`, `3314:568`), linked from the "Tìm hiểu" links on the landing page.
 - `css/styles.css` – design tokens (colors, gradient, Mulish type scale), desktop layout matching the 1440px frame, responsive breakpoints for tablet/phone.
 - `css/course.css` – styles for the course detail pages.
-- `js/main.js` – course filter chips, auto-playing image slider (inside the Giảng viên section, next to the copy; pauses on hover/focus and respects reduced motion), prefill of the consultation form from course/package links, mobile menu, form confirmation.
+- `cam-nang.html` + `css/brochure.css` + `js/brochure.js` – post-form page that waits, auto-downloads the brochure PDF and links back to the homepage.
+- `js/main.js` – course filter chips, auto-playing image slider (inside the Giảng viên section, next to the copy; pauses on hover/focus and respects reduced motion), prefill of the consultation form from course/package links, mobile menu, required-field validation / disabled submit state.
 - `assets/img/` – photos/logos downloaded from Figma and compressed (logo trimmed). `slide-1.jpg` … `slide-4.jpg` are the 4 slides of the slider in the Giảng viên section.
 - `assets/fonts/` – self-hosted Mulish (latin + vietnamese subsets).
 
@@ -25,5 +26,5 @@ python -m http.server 8080
 
 - The Figma `Thông tin cần biết` block (`3311:873`) is hidden in the Demo 1 frame, so it is not rendered.
 - Mobile carousel + pagination dots (from the mobile frames) were replaced by a stacked card layout; the mobile menu is a simple anchor list.
-- The consultation form posts to FormSubmit (`https://formsubmit.co/Tuoitretraining6724@gmail.com`), which forwards each submission as an email. FormSubmit requires a one-time activation: submit the form once on the live site, then click the "Activate Form" link sent to Tuoitretraining6724@gmail.com. After that the page redirects back to `index.html?sent=1#tu-van` and shows the confirmation message.
+- The consultation form posts to FormSubmit (`https://formsubmit.co/Tuoitretraining6724@gmail.com`), which forwards each submission as an email. All fields are required and the submit button stays disabled until every field is filled and valid. FormSubmit requires a one-time activation: submit the form once on the live site, then click the "Activate Form" link sent to Tuoitretraining6724@gmail.com. After a successful submission FormSubmit redirects to `cam-nang.html`, which shows a short "preparing brochure" progress state, then auto-downloads `assets/brochure/brochure-trung-tam-dao-tao-tuoi-tre.pdf` (compressed from the original 29 MB Canva export to ~2.6 MB) and offers a manual download button as fallback.
 - Copy for the "Điều kiện thực hiện" eyebrow, custom-program lead, footer description and form placeholders was inferred from the design screenshot because the Figma MCP Starter quota ran out before those two sections could be fetched as context. Everything else comes verbatim from the Figma design context.

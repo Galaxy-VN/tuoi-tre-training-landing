@@ -90,10 +90,19 @@ document.querySelectorAll('[data-slider]').forEach((slider) => {
   play();
 });
 
-// Consultation form posts natively to FormSubmit (Tuoitretraining6724@gmail.com);
-// FormSubmit redirects back to index.html?sent=1#tu-van, where we show the confirmation.
+// Consultation form posts natively to FormSubmit (Tuoitretraining6724@gmail.com), which
+// redirects to cam-nang.html (waiting page + auto brochure download).
+// The submit button stays disabled until every required field is filled and valid.
+const consultForm = document.getElementById('consult-form');
+if (consultForm) {
+  const submitButton = consultForm.querySelector('.form__submit');
+  const syncSubmitState = () => { submitButton.disabled = !consultForm.checkValidity(); };
+  consultForm.addEventListener('input', syncSubmitState);
+  consultForm.addEventListener('change', syncSubmitState);
+  syncSubmitState();
+}
+
+// Legacy redirect target from earlier FormSubmit config.
 if (new URLSearchParams(location.search).has('sent')) {
-  const formStatus = document.getElementById('form-status');
-  formStatus.textContent = 'Cảm ơn bạn! Tuổi Trẻ Training sẽ liên hệ tư vấn trong 24 giờ làm việc.';
-  formStatus.hidden = false;
+  location.replace('cam-nang.html');
 }

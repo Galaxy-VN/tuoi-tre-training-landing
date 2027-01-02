@@ -90,16 +90,61 @@ document.querySelectorAll('[data-slider]').forEach((slider) => {
   play();
 });
 
-// Consultation form posts natively to FormSubmit (Tuoitretraining6724@gmail.com), which
-// redirects to cam-nang.html (waiting page + auto brochure download).
-// The submit button stays disabled until every required field is filled and valid.
+// Consultation form: the submit button stays disabled until every required field
+// is filled and valid. Submissions go to FormSubmit's AJAX endpoint so the browser
+// never leaves the site for formsubmit.co; on success we open cam-nang.html
+// (waiting page + auto brochure download).
 const consultForm = document.getElementById('consult-form');
 if (consultForm) {
   const submitButton = consultForm.querySelector('.form__submit');
-  const syncSubmitState = () => { submitButton.disabled = !consultForm.checkValidity(); };
+  const status = document.getElementById('form-status');
+  const submitLabel = submitButton.textContent;
+  let sending = false;
+  const isComplete = () => consultForm.checkValidity();
+  const syncSubmitState = () => { submitButton.disabled = sending || !isComplete(); };
+  const setStatus = (message, isError = false) => {
+    status.textContent = message;
+    status.hidden = !message;
+    status.classList.toggle('form__status--error', isError);
+  };
   consultForm.addEventListener('input', syncSubmitState);
   consultForm.addEventListener('change', syncSubmitState);
   syncSubmitState();
+
+  consultForm.addEventListener('submit', async (event) => {
+    event.preventDefault();
+    if (sending || !isComplete()) {
+      consultForm.reportValidity();
+      return;
+    }
+    sending = true;
+    submitButton.textContent = 'Đang gửi yêu cầu...';
+    setStatus('');
+    syncSubmitState();
+    const controller = new AbortController();
+    const timeout = setTimeout(() => controller.abort(), 25000);
+    try {
+      const response = await fetch('https://formsubmit.co/ajax/Tuoitretraining6724@gmail.com', {
+        method: 'POST',
+        body: new FormData(consultForm),
+        headers: { Accept: 'application/json' },
+        signal: controller.signal,
+      });
+      const result = await response.json().catch(() => ({}));
+      if (!response.ok || result.success === 'false' || result.success === false) {
+        throw new Error(result.message || `HTTP ${response.status}`);
+      }
+      location.href = 'cam-nang.html';
+      return;
+    } catch (error) {
+      setStatus('Không thể gửi yêu cầu. Vui lòng thử lại hoặc email Tuoitretraining6724@gmail.com.', true);
+    } finally {
+      clearTimeout(timeout);
+      sending = false;
+      submitButton.textContent = submitLabel;
+      syncSubmitState();
+    }
+  });
 }
 
 // Legacy redirect target from earlier FormSubmit config.

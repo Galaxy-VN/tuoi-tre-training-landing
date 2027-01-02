@@ -116,7 +116,7 @@ h1, h2, h3, h4, p { margin: 0; }
 .hero__copy { flex: 1; min-width: 0; display: flex; flex-direction: column; align-items: flex-start; gap: 24px; }
 .hero__eyebrow { display: flex; align-items: center; gap: 10px; font-size: 12px; font-weight: 700; letter-spacing: 0.04em; }
 .hero__line { width: 24px; height: 2px; background: #fff; flex-shrink: 0; }
-.hero__title { font-size: 64px; line-height: 68px; font-weight: 800; letter-spacing: -0.03em; color: var(--ink-2); }
+.hero__title { font-size: 55px; line-height: 68px; font-weight: 800; letter-spacing: -0.03em; color: var(--ink-2); }
 .hero__title span { color: #fff; }
 .hero__lead { font-size: 20px; line-height: 28px; font-weight: 600; }
 .hero__actions { display: flex; align-items: flex-start; gap: 14px; }
@@ -410,6 +410,25 @@ h1, h2, h3, h4, p { margin: 0; }
 }
 .pay-row__pct { width: 61px; text-align: center; flex-shrink: 0; color: var(--red); font-size: 26px; font-weight: 800; }
 
+.info { padding: 80px 0; }
+.info__inner { display: grid; grid-template-columns: minmax(0, 460px) minmax(0, 650px); justify-content: space-between; gap: 80px; align-items: start; }
+.info__copy { display: flex; flex-direction: column; gap: 18px; }
+.info__questions { display: flex; flex-direction: column; }
+.info__question {
+  display: flex;
+  align-items: center;
+  min-height: 64px;
+  padding: 18px 0;
+  border-top: 1px solid var(--red);
+  font-size: 15px;
+  line-height: 22px;
+  font-weight: 700;
+  color: var(--ink-2);
+  transition: color 0.15s ease;
+}
+.info__question:last-child { border-bottom: 1px solid var(--red); }
+.info__question:hover { color: var(--red); }
+
 .custom { margin-top: 72px; display: flex; flex-direction: column; align-items: flex-start; gap: 20px; }
 .custom__lead { max-width: 760px; font-size: 16px; line-height: 28px; font-weight: 600; color: var(--navy); }
 .custom__steps { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; width: 100%; }
@@ -541,6 +560,8 @@ h1, h2, h3, h4, p { margin: 0; }
   .day__highlight { width: 100%; height: auto; min-height: 220px; }
   .partners { flex-wrap: wrap; justify-content: center; gap: 20px 28px; }
 
+  .info__inner { grid-template-columns: 1fr; gap: 32px; }
+
   .custom__steps { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 
   .footer__inner { grid-template-columns: 1fr; gap: 40px; }
@@ -565,7 +586,7 @@ h1, h2, h3, h4, p { margin: 0; }
 
   .intro { padding: 48px 0; }
   .directions, .roadmap, .instructors, .day { padding: 44px 0; }
-  .outcomes, .pricing, .conditions { padding: 48px 0; }
+  .outcomes, .pricing, .conditions, .info { padding: 48px 0; }
   .footer { padding: 48px 0; }
 
   .outcome-card, .price-card { padding: 20px; }
